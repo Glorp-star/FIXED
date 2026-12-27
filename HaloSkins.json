@@ -15,20 +15,20 @@
     {
       "name": "HaloSkins.utoc",
       "url": "https://github.com/Glorp-star/Paks/releases/download/Paks/HaloSkins.utoc",
-      "size": 113422,
-      "sha256": "0dbd52d0ec7b834fe69e01f5978583739c08c8619706056eb14b5be8c9a96fd3"
+      "size": 9873,
+      "sha256": "cd68dafb6bbb8a74c648cc51289389b27409d949b4c0e553b75a925b803496ac"
     },
     {
       "name": "HaloSkins.ucas",
       "url": "https://github.com/Glorp-star/Paks/releases/download/Paks/HaloSkins.ucas",
-      "size": 316186603,
-      "sha256": "1dab4dd49b18e3abc83a52c99dea57f5b5e357486428d5310bacf6fc173d745d"
+      "size": 18279583,
+      "sha256": "118f4eedb2db30e4ace01bfa70140fe99836741e21b1135c518bc454cbee334f"
     },
     {
       "name": "HaloSkins.dll",
       "url": "https://github.com/Glorp-star/Paks/releases/download/Paks/HaloSkins.dll",
-      "size": 189440,
-      "sha256": "e820176522b443e66d09ff132dfe0003f0bbb971ef23162aa094b3bced54e196"
+      "size": 184320,
+      "sha256": "bcf8e47bb6da6b38d4ce29abd4645470f554803fa207651689de6ec49ec1644c"
     }
   ]
 }

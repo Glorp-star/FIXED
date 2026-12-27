@@ -1,12 +1,6 @@
 {
   "files": [
     {
-      "name": "HaloSkins.dll",
-      "url": "https://github.com/Glorp-star/Paks/releases/download/Paks/HaloSkins.dll",
-      "size": 189440,
-      "sha256": "e820176522b443e66d09ff132dfe0003f0bbb971ef23162aa094b3bced54e196"
-    },
-    {
       "name": "HaloSkins.pak",
       "url": "https://github.com/Glorp-star/Paks/releases/download/Paks/HaloSkins.pak",
       "size": 347,
@@ -29,6 +23,12 @@
       "url": "https://github.com/Glorp-star/Paks/releases/download/Paks/HaloSkins.ucas",
       "size": 18279583,
       "sha256": "118f4eedb2db30e4ace01bfa70140fe99836741e21b1135c518bc454cbee334f"
+    },
+    {
+      "name": "HaloSkins.dll",
+      "url": "https://github.com/Glorp-star/Paks/releases/download/Paks/HaloSkins.dll",
+      "size": 184320,
+      "sha256": "bcf8e47bb6da6b38d4ce29abd4645470f554803fa207651689de6ec49ec1644c"
     }
   ]
 }
